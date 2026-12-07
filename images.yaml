@@ -45,37 +45,37 @@ defaults:
 # The six REP-2001 tiers. `tiers: [all]` in a spec's front matter means these.
 tiers:
   ros-core:
-    osrf:  {repo: docker.io/library/ros, tag: lyrical-ros-core, digest: "sha256:9401a1727b686a34b6775b43365f3805d47472840a4041dcf0f0ee3601992047"}
+    osrf:  {repo: docker.io/library/ros, tag: lyrical-ros-core, digest: "sha256:db1376a2739e7a7b40434c38e57398842c10f7a4d88b3098ea5ac879d592b436"}
     oeros: {image: oeros-container-ros-core, repository: oeros-ros-core}
-    sloretz: {repo: ghcr.io/sloretz/ros, tag: lyrical-ros-core, digest: "sha256:7ce83ba3f256e8adf295bbc9e643c9cb28079b81682d94181c0b69cacb8abe36"}
+    sloretz: {repo: ghcr.io/sloretz/ros, tag: lyrical-ros-core, digest: "sha256:b9a89edd7da3668df208ff2822dfdade10a1cc340eebb08012c56a7a1620d945"}
   ros-base:
-    osrf:  {repo: docker.io/library/ros, tag: lyrical-ros-base, digest: "sha256:3224ee150cb02eb89a5e0811bc267b57ed3a91b9c10191df57810726a7e916d7"}
+    osrf:  {repo: docker.io/library/ros, tag: lyrical-ros-base, digest: "sha256:2c189bf7c3778598c7e3146caaad8a5bef6c68a35994656ba1374248e8bab65f"}
     oeros: {image: oeros-container-ros-base, repository: oeros-ros-base}
-    sloretz: {repo: ghcr.io/sloretz/ros, tag: lyrical-ros-base, digest: "sha256:1b558d64f0bc967373557a5e6853e1f03f117962f9582a8c202a8c82adaad1ad"}
+    sloretz: {repo: ghcr.io/sloretz/ros, tag: lyrical-ros-base, digest: "sha256:f4e533117bba609a829f5bf1d913c6f74e3b1fec874976c1bb497e6abc5e5fb0"}
   perception:
-    osrf:  {repo: docker.io/library/ros, tag: lyrical-perception, digest: "sha256:913bb01eaf273358ac96343fa6d2ac5da3bd369b8fe8a48fb82b7022052cf5b2"}
+    osrf:  {repo: docker.io/library/ros, tag: lyrical-perception, digest: "sha256:11384c8c4d55d5ebd6abde7a1f7cc83a5896d3db6fe192adecb235763bd63ebc"}
     oeros: {image: oeros-container-perception, repository: oeros-perception, namespace: desktop/}
-    sloretz: {repo: ghcr.io/sloretz/ros, tag: lyrical-perception, digest: "sha256:062eee46acc2eece42371fbb559a03181813cc9d1b3bf2a7be88d619927cde6a"}
+    sloretz: {repo: ghcr.io/sloretz/ros, tag: lyrical-perception, digest: "sha256:0cb321d1fa786172c2441c9497c856bbed4ba77192c200ca29b3090694b6bf35"}
   simulation:
     osrf:  {repo: docker.io/osrf/ros, tag: lyrical-simulation, digest: "sha256:e4a9a9a8f14dc509563f8d0786452e2982ac70f4132e5432e5986e6005e1b8ba"}
     osrf_arches: [amd64]  # no arm64 build; falls back to sloretz, see the note above
     oeros: {image: oeros-container-simulation, repository: oeros-simulation, namespace: desktop/}
-    sloretz: {repo: ghcr.io/sloretz/ros, tag: lyrical-simulation, digest: "sha256:e8159d50e8bc9fc82ba1190685447011f1a8b82e7fd84a11fdded884d024e595"}
+    sloretz: {repo: ghcr.io/sloretz/ros, tag: lyrical-simulation, digest: "sha256:f47e7d3111436ddd356204b32ec0731e00a71e452c8b0ab2b3265c941d840803"}
   desktop:
     osrf:  {repo: docker.io/osrf/ros, tag: lyrical-desktop, digest: "sha256:cd0f24da968e3a7e8d0ef76b8d3684483235c86f5ab6a69ca2d4c9d7368a71f7"}
     osrf_arches: [amd64]  # no arm64 build; falls back to sloretz, see the note above
     oeros: {image: oeros-container-desktop, repository: oeros-desktop, namespace: desktop/}
-    sloretz: {repo: ghcr.io/sloretz/ros, tag: lyrical-desktop, digest: "sha256:e13691db28a77099c2480174efac8444d3af92ea941f1c243d4a73cf7ffba52f"}
+    sloretz: {repo: ghcr.io/sloretz/ros, tag: lyrical-desktop, digest: "sha256:c6425feb3e988b9bf7462a11caa8715f4e189081c21cfd9455c08f237a6ca89f"}
   desktop-full:
     osrf:  {repo: docker.io/osrf/ros, tag: lyrical-desktop-full, digest: "sha256:12f03ad224f4f7801c4eeb320934b198fe0b9536d70f2f617894da08ca3bedba"}
     osrf_arches: [amd64]  # no arm64 build; falls back to sloretz, see the note above
     oeros: {image: oeros-container-desktop-full, repository: oeros-desktop-full, namespace: desktop/}
-    sloretz: {repo: ghcr.io/sloretz/ros, tag: lyrical-desktop-full, digest: "sha256:670b60fd8358a81050f11b1a539457da56dc196674f42e4a0e1aa27dc9edda4a"}
+    sloretz: {repo: ghcr.io/sloretz/ros, tag: lyrical-desktop-full, digest: "sha256:4d0e2768f2e78c64cca1f13c433fc0cbf66659f1722892e991083243c379ac2c"}
 
 # Build-tools pairing (PS-005, PS-006): OSRF ros-base ships colcon and rosdep, oeros keeps
 # them in ros-dev. Accepted, intended difference. Used only by specs that list `dev` in their
 # front matter tiers.
 extra_tiers:
   dev:
-    osrf:  {repo: docker.io/library/ros, tag: lyrical-ros-base, digest: "sha256:3224ee150cb02eb89a5e0811bc267b57ed3a91b9c10191df57810726a7e916d7"}
+    osrf:  {repo: docker.io/library/ros, tag: lyrical-ros-base, digest: "sha256:2c189bf7c3778598c7e3146caaad8a5bef6c68a35994656ba1374248e8bab65f"}
     oeros: {image: oeros-container-ros-dev, repository: oeros-ros-dev}
